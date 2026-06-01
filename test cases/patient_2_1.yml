@@ -1,0 +1,13 @@
+# dd R+, dd [11m-3a] - ≥ 1 dose : AF entre 5 et 6a et 2a après dd
+eval: 2005-01-01
+dob: 2000-01-01
+sex: F
+Conditions: 
+  C962: 1.1 # Poids en kg
+Vaccines: 
+- product: VAC0541 # BOOSTRIX
+  date: 2000-02-01
+- product: VAC0541 # BOOSTRIX
+  date: 2004-01-01
+  booster: true
+  

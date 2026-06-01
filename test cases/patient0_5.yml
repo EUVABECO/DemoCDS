@@ -1,0 +1,9 @@
+# Comment
+eval: 2025-02-01
+dob: 2025-01-01
+sex: F
+Conditions: 
+  C962: 1.1 # Poids en kg
+Vaccines: 
+- product: VAC1051 # PFIZER COMIRNATY-30 XBB.1.5
+  date: 2025-01-15
