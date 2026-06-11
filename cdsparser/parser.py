@@ -277,7 +277,8 @@ class Actions(object):
         if elements[2].text != '':
             age_param = elements[2].elements[0].elements[0]
             if type(age_param) == Literal:
-                age_min=age_max = age_param
+                age_min= age_param
+                age_max = None
             else:
                 age_min = age_param.elements[0]
                 age_max = age_param.elements[1]
@@ -285,7 +286,8 @@ class Actions(object):
         if elements[3].text != '':
             delay_param=elements[3].elements[0].elements[0]
             if type(delay_param) == Literal:
-                delay_min = delay_max = delay_param
+                delay_min =delay_param
+                delay_max = None
             else:
                 delay_min = delay_param.elements[0]
                 delay_max = delay_param.elements[1]

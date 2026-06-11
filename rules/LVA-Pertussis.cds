@@ -30,17 +30,13 @@ FOLDER 0 "Common (Polio-Pertussis specific [15d-16y] old)"
   FOLDER 02 "Last dose is not a booster"
     IF CALC:Per_last_dose_is_booster = false
 
-    FOLDER 021 "One dose"
-      IF CALC:Per_doses_received = 1
-
       RULE 021/01 "Booster-, 1 dose: To do from 4m old and 1m after LD"
-        IF CALC:Age>=2m
+      IF CALC:Per_doses_received = 1
         DO Recommended
           Status DUE
           Age 4m
           Delay 1m from CALC:Per_last_dose_date
       END RULE 021/01
-    END FOLDER 021
 
     FOLDER 022 "Two doses"
       IF CALC:Per_doses_received = 2

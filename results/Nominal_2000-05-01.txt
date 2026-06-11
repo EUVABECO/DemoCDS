@@ -1,0 +1,12 @@
+Patient Nominal
+Born 2000-01-01
+Evaluation on 2000-05-01
+DIPHTHERIA
+  Action = Recommended, Status =DUE
+To do between 2000-07-01 and 2136-11-23
+PERTUSSIS
+  Action = Recommended, Status =DUE
+To do between 2000-07-01 and 2136-11-23
+TETANUS
+  Action = Recommended, Status =DUE
+To do between 2000-07-01 and 2136-11-23

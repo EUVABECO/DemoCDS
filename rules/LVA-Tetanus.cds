@@ -22,10 +22,9 @@ FOLDER 0 "Common"
     IF CALC:T_last_dose_is_booster = false
 
     FOLDER 021 "One dose"
-      IF CALC:T_doses_received  = 1
-
       RULE 021/01 "Booster-, 1 dose: To do from 4m old and 1m after LD"
-        IF CALC:Age>=2m
+
+      IF CALC:T_doses_received  = 1
         DO Recommended
           Status DUE
           Age 4m
